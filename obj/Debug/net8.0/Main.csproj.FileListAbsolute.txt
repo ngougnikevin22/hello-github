@@ -1,0 +1,14 @@
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\bin\Debug\net8.0\Main.exe
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\bin\Debug\net8.0\Main.deps.json
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\bin\Debug\net8.0\Main.runtimeconfig.json
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\bin\Debug\net8.0\Main.dll
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\bin\Debug\net8.0\Main.pdb
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.AssemblyInfoInputs.cache
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.AssemblyInfo.cs
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.dll
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\refint\Main.dll
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.pdb
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\Main.genruntimeconfig.cache
+C:\Users\Administrator\OneDrive\Documents\College la cite\semestre2\Assurance qualité logiciel\semaine11\Main\obj\Debug\net8.0\ref\Main.dll
